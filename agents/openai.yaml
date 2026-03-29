@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书交易表维护"
+  short_description: "维护飞书交易表字段、每日上传、缺字段追问和结果核对"
+  default_prompt: "Use $lark-trade-base-maintainer to maintain the Feishu trading base, collect missing trade fields through follow-up questions, and keep the upload docs in sync."
